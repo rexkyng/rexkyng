@@ -1,3 +1,5 @@
+![minutes listened](https://wrapped.devmatei.com/badge/timescam?type=minutes&color=bd93f9&service=listenbrainz&range=this_year)
+
 > i'm too lazy and below is generated with ai
 
 # Hi there, I'm Rex! 👋
